@@ -286,7 +286,7 @@ a:hover {
 }
 
 .talk-list > li + li {
-  margin-top: 0.875rem;
+  margin-top: 1rem;
 }
 
 .talk-video {
