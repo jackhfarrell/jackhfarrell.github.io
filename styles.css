@@ -279,16 +279,13 @@ a:hover {
   margin-bottom: 64px;
 }
 
+.talk-list {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
 .talk-list li {
   margin-bottom: 32px;
-}
-
-.talk-list ul {
-  margin-block: 8px 0;
-}
-
-.talk-list ul li {
-  margin-bottom: 4px;
 }
 
 .talk-video {
