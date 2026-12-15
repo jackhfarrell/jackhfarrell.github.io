@@ -275,32 +275,72 @@ a:hover {
 
 /* Talks */
 
-.talk-section {
-  margin-bottom: 2.5rem;
+.talks {
+  display: grid;
+  gap: 2.75rem;
+  margin-block: 2.5rem 4rem;
 }
 
-.talk-list {
-  margin-block: 0;
-  padding-inline-start: 1.25rem;
-  list-style: disc;
+.talk {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  gap: 2rem;
+  align-items: center;
 }
 
-.talk-list > li + li {
-  margin-top: 1rem;
-}
-
-.talk-video {
-  margin-top: 8px;
-}
-
-.talk-video iframe {
-  max-width: 100%;
+.talk img {
+  display: block;
+  width: 100%;
   height: auto;
-  border: 0;
-  border-left: 1px solid var(--blue);
-  border-radius: 0 8px 8px 0;
-  background: #222;
-  box-shadow: 0 2px 12px rgba(135, 213, 248, 0.08);
+}
+
+.talk h2 {
+  margin: 0 0 0.6rem;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.talk ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #cfcfcf;
+}
+
+.talk li {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.85rem;
+  line-height: 1.5;
+}
+
+.talk li + li {
+  margin-top: 0.5rem;
+}
+
+.talk a {
+  font-weight: 500;
+}
+
+@media screen and (max-width: 640px) {
+  .talk {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .talk img {
+    width: min(100%, 240px);
+    margin-inline: auto;
+  }
+
+  .talk li span {
+    flex-basis: 100%;
+  }
+
+  .talk li + li {
+    margin-top: 1rem;
+  }
 }
 
 @media screen and (max-width: 768px) {

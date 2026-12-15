@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css?v=20261202-talk-pdf-icons">
+    <link rel="stylesheet" href="/styles.css?v=20261215-talks">
     <script src="https://kit.fontawesome.com/00cc8e5e28.js" crossorigin="anonymous" defer></script>
     <script src="/script.js" defer></script>
 </head>
@@ -32,58 +32,109 @@
     <header>
         <h1>Talks</h1>
     </header>
-    <main>
-        <section class="talk-section">
-            <h2>Invited</h2>
-            <hr class="section-divider">
-            <ul class="talk-list">
-                <li>
-                    <em><a href="/talks/simoncelli-2026/simoncelli-talk.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Computational Fluid Mechanics for Electrons</a></em>, Simoncelli Group, Columbia University (2026).
-                </li>
-                <li>
-                    <em><a href="/talks/cpht%202026/2026_cpht_computational_fluid_mechanics.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Computational Fluid Mechanics for Electrons</a></em>, Centre de Physique Théorique, École Polytechnique (2026).
-                </li>
-                <li>
-                    <em><a href="/talks/columbia%202025/columbia_talk.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Compressible Flow Instabilities in Electronic Liquids</a></em>, Cory Dean Group Meeting, Columbia University (2025).
-                </li>
-                <li>
-                    <em><a href="/talks/ctqm/2023-04-07-jack_ctqm.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Generalized Time-Reversal Symmetry and Effective Theories for Nonequilibrium Matter</a></em>, CTQM Seminar, Center for Theory of Quantum Matter (2024).
-                </li>
-            </ul>
-        </section>
-        <section class="talk-section">
-            <h2>Contributed</h2>
-            <hr class="section-divider">
-            <ul class="talk-list">
-                <li>
-                    <em><a href="/talks/indico%202026/indico%202026.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;2D electron transport in complex device geometries</a></em>, Correlated Quantum Systems workshop, Institut Pascal (2026).
-                    <div class="talk-video">
-                        <iframe width="320" height="180" src="https://www.youtube.com/embed/n0ePCLju61I" title="2D electron transport in complex device geometries talk video" loading="lazy" allowfullscreen></iframe>
-                    </div>
-                </li>
-                <li>
-                    <em><a href="/talks/aps%202026/aps%202026.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;2D electron transport in complex device geometries</a></em>, APS Global Physics Summit (2026).
-                </li>
-                <li>
-                    <em><a href="/talks/aps%202025/2025%20Jack%20APS.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Endpoint of a ballistic Dyakonov-Shur instability</a></em>, APS Global Physics Summit (2025).
-                </li>
-                <li>
-                    <em><a href="/talks/aps%202024/2024%20Jack%20APS.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Generalized Time-Reversal Symmetry and Effective Theories for Nonequilibrium Matter</a></em>, APS March Meeting (2024).
-                </li>
-                <li>
-                    <em><a href="/talks/uqm/active-matter-poster.pdf" target="_blank" rel="noopener noreferrer" title="Poster (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Generalized Time-Reversal Symmetry and Effective Theories for Nonequilibrium Matter</a></em>, UQM: Ultra Quantum Matter (2024) — Poster Presentation.
-                </li>
-                <li>
-                    <em><a href="/talks/cuny/CUNY%20workshop%202024.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Constant density flocking without long range order</a></em>, Quantum, Classical, and Active Fluids workshop, CUNY Graduate Center (2024).
-                    <div class="talk-video">
-                        <iframe width="320" height="180" src="https://www.youtube.com/embed/2ESzYjX_Q_A" title="Constant density flocking talk video" loading="lazy" allowfullscreen></iframe>
-                    </div>
-                </li>
-                <li>
-                    <em><a href="/talks/helix/2023-03-09%20Helix%20March%20Meeting.pdf" target="_blank" rel="noopener noreferrer" title="Slides (PDF)"><i class="fa-solid fa-file-pdf fa-fw" aria-hidden="true"></i>&nbsp;Hydrodynamics with Helical Symmetry</a></em>, APS March Meeting (2023).
-                </li>
-            </ul>
-        </section>
+    <main class="talks">
+        <article class="talk">
+            <img src="figures/nozzle.webp" width="660" height="396" alt="Simulated voltage across a graphene nozzle">
+            <div>
+                <h2>Computational Fluid Mechanics for Electrons</h2>
+                <ul>
+                    <li>
+                        <span>Simoncelli Group, Columbia University · 2026 · Invited</span>
+                        <a href="/talks/simoncelli-2026/simoncelli-talk.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for Simoncelli Group, Columbia University, 2026">Slides</a>
+                    </li>
+                    <li>
+                        <span>Centre de Physique Théorique, École Polytechnique · 2026 · Invited</span>
+                        <a href="/talks/cpht%202026/2026_cpht_computational_fluid_mechanics.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for Centre de Physique Théorique, École Polytechnique, 2026">Slides</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/device.webp" width="660" height="396" alt="Current branching through a five-terminal device">
+            <div>
+                <h2>2D Electron Transport in Complex Device Geometries</h2>
+                <ul>
+                    <li>
+                        <span>Correlated Quantum Systems workshop, Institut Pascal · 2026</span>
+                        <a href="/talks/indico%202026/indico%202026.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for Correlated Quantum Systems workshop, Institut Pascal, 2026">Slides</a>
+                        <a href="https://www.youtube.com/watch?v=n0ePCLju61I" aria-label="Video from Correlated Quantum Systems workshop, Institut Pascal, 2026">Video</a>
+                    </li>
+                    <li>
+                        <span>APS Global Physics Summit · 2026</span>
+                        <a href="/talks/aps%202026/aps%202026.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for APS Global Physics Summit, 2026">Slides</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/oscillations.webp" width="660" height="396" alt="Growing oscillations that settle to a constant amplitude">
+            <div>
+                <h2>Compressible Flow Instabilities in Electronic Liquids</h2>
+                <ul>
+                    <li>
+                        <span>Cory Dean Group Meeting, Columbia University · 2025 · Invited</span>
+                        <a href="/talks/columbia%202025/columbia_talk.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for Cory Dean Group Meeting, Columbia University, 2025">Slides</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/channel.webp" width="660" height="396" alt="Electron channel with asymmetric boundary conditions">
+            <div>
+                <h2>Endpoint of a Ballistic Dyakonov–Shur Instability</h2>
+                <ul>
+                    <li>
+                        <span>APS Global Physics Summit · 2025</span>
+                        <a href="/talks/aps%202025/2025%20Jack%20APS.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for APS Global Physics Summit, 2025">Slides</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/symmetry.webp" width="660" height="396" alt="Schematic of symmetry breaking into two dynamical states">
+            <div>
+                <h2>Generalized Time-Reversal Symmetry and Effective Theories for Nonequilibrium Matter</h2>
+                <ul>
+                    <li>
+                        <span>CTQM Seminar, Center for Theory of Quantum Matter · 2024 · Invited</span>
+                        <a href="/talks/ctqm/2023-04-07-jack_ctqm.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for CTQM Seminar, Center for Theory of Quantum Matter, 2024">Slides</a>
+                    </li>
+                    <li>
+                        <span>APS March Meeting · 2024</span>
+                        <a href="/talks/aps%202024/2024%20Jack%20APS.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for APS March Meeting, 2024">Slides</a>
+                    </li>
+                    <li>
+                        <span>UQM: Ultra Quantum Matter · 2024</span>
+                        <a href="/talks/uqm/active-matter-poster.pdf" target="_blank" rel="noopener noreferrer" aria-label="Poster for UQM: Ultra Quantum Matter, 2024">Poster</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/flocking.webp" width="660" height="396" alt="Vortex dynamics in the XY and active models">
+            <div>
+                <h2>Constant-Density Flocking Without Long-Range Order</h2>
+                <ul>
+                    <li>
+                        <span>Quantum, Classical, and Active Fluids workshop, CUNY Graduate Center · 2024</span>
+                        <a href="/talks/cuny/CUNY%20workshop%202024.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for Quantum, Classical, and Active Fluids workshop, CUNY Graduate Center, 2024">Slides</a>
+                        <a href="https://www.youtube.com/watch?v=2ESzYjX_Q_A" aria-label="Video from Quantum, Classical, and Active Fluids workshop, CUNY Graduate Center, 2024">Video</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
+        <article class="talk">
+            <img src="figures/helix.webp" width="660" height="396" alt="Helical surface winding around the z axis">
+            <div>
+                <h2>Hydrodynamics with Helical Symmetry</h2>
+                <ul>
+                    <li>
+                        <span>APS March Meeting · 2023</span>
+                        <a href="/talks/helix/2023-03-09%20Helix%20March%20Meeting.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides for APS March Meeting, 2023">Slides</a>
+                    </li>
+                </ul>
+            </div>
+        </article>
     </main>
 </body>
 </html>
