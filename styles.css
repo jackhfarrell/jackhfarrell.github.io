@@ -86,85 +86,49 @@ a:hover {
   text-decoration: underline;
 }
 
-.nav-toggle {
-  display: none;
-  height: 50px;
-  padding-inline: 18px;
-  border: 0;
-  background: transparent;
-  color: #f2f2f2;
-  cursor: pointer;
-  font: inherit;
-  line-height: 50px;
-}
-
-.nav-toggle:hover {
-  filter: brightness(50%);
-}
-
 /* Home */
 
-.page-container {
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
-  margin-top: 32px;
-}
-
-.sidebar {
-  flex-shrink: 0;
-  width: 220px;
-}
-
-.sidebar h2 {
-  margin-block: 16px 4px;
-  font-size: 1.5rem;
-}
-
-.sidebar .tagline {
-  margin-block: 4px 12px;
-  color: #cfcfcf;
-  font-size: 0.916667rem;
-  text-align: left;
+.profile {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  gap: 1.5rem 3rem;
+  max-width: 780px;
+  margin: clamp(3rem, 9vh, 7rem) auto;
+  font-size: 1.125rem;
+  line-height: 1.55;
 }
 
 .profile-pic {
-  display: block;
-  width: 120px;
-  margin: 0 auto 28px;
+  grid-row: 1 / 4;
+  width: 100%;
+  height: auto;
   border-radius: 50%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  transform: scale(1.25);
-  transform-origin: center;
 }
 
-.contact-section {
-  margin-top: 8px;
+.profile h1 {
+  margin: 0 0 0.3rem;
+  padding: 0;
+  text-align: left;
+  font-size: 2.25rem;
+  line-height: 1.15;
+}
+
+.bio p {
+  text-align: left;
+  text-wrap: pretty;
+}
+
+.bio p:last-child {
+  margin-bottom: 0;
 }
 
 .contact-list {
-  margin-top: 8px;
-  padding-left: 0;
-  list-style-type: none;
-}
-
-.contact-list li {
   display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 6px;
-  font-size: 0.916667rem;
-}
-
-.contact-list li i {
-  width: 18px;
-  color: var(--blue);
-  text-align: center;
-}
-
-.main-content {
-  flex: 1;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 /* Research and teaching cards */
@@ -258,15 +222,29 @@ a:hover {
   text-align: left;
 }
 
-.teaching p:last-child {
+.course-description p:last-child {
   margin-bottom: 0;
 }
 
 .inquiry {
   display: grid;
   grid-template-columns: 38% 1fr;
-  align-items: center;
-  gap: 2rem;
+  grid-template-rows: auto 1fr;
+  column-gap: 2rem;
+}
+
+.inquiry img {
+  grid-row: 1 / 3;
+  align-self: center;
+}
+
+.date::before,
+.course-details span::before {
+  content: "· ";
+}
+
+.course-details em {
+  display: block;
 }
 
 .inquiry img,
@@ -323,33 +301,6 @@ a:hover {
   font-weight: 400;
 }
 
-@media screen and (max-width: 768px) {
-  .inquiry {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .inquiry img {
-    max-width: 420px;
-    margin-inline: auto;
-  }
-
-  .poster-gallery {
-    grid-template-columns: repeat(2, 1fr);
-    column-gap: 1rem;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  .poster-gallery {
-    grid-template-columns: 1fr;
-  }
-
-  .teaching table {
-    font-size: 0.9rem;
-  }
-}
-
 /* Talks */
 
 .talks {
@@ -388,8 +339,14 @@ a:hover {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 0.2rem 0.85rem;
+  gap: 0.2rem 0.3rem;
   line-height: 1.5;
+}
+
+@media screen and (min-width: 769px) {
+  .talk a {
+    margin-left: 0.55rem;
+  }
 }
 
 .talk li + li {
@@ -400,82 +357,145 @@ a:hover {
   font-weight: 500;
 }
 
-@media screen and (max-width: 640px) {
-  .talk {
-    grid-template-columns: 1fr;
-    gap: 1rem;
+@media screen and (max-width: 768px) {
+  body {
+    padding-inline: clamp(1rem, 5vw, 1.75rem);
   }
 
-  .talk img {
-    width: min(100%, 240px);
+  .topnav {
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    max-width: 26rem;
     margin-inline: auto;
   }
 
-  .talk li span {
-    flex-basis: 100%;
+  .topnav a {
+    padding: 0;
   }
 
-  .talk li + li {
-    margin-top: 1rem;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .topnav a:not(:first-child) {
+  .topnav a.title,
+  .topnav a i,
+  .topnav a svg {
     display: none;
   }
 
-  .topnav .nav-toggle {
-    display: block;
+  .topnav a.active {
+    color: var(--blue);
+    filter: none;
   }
 
-  .topnav.is-open {
-    position: relative;
-    display: block;
-  }
-
-  .topnav.is-open .nav-toggle {
-    position: absolute;
-    top: 0;
-    right: 0;
-  }
-
-  .topnav.is-open a {
-    display: block;
-    margin-left: 0;
-    text-align: left;
-  }
-
-  .page-container {
-    flex-direction: column;
-    gap: 32px;
-  }
-
-  .sidebar {
-    display: flex;
-    flex-direction: column;
+  .profile {
+    grid-template-columns: min(24vw, 7rem) 1fr;
     align-items: center;
-    width: 100%;
-    text-align: center;
-  }
-
-  .sidebar h2,
-  .sidebar .tagline {
-    text-align: center;
+    gap: 1.5rem 1rem;
+    max-width: 34rem;
+    margin-block: 2.5rem;
+    font-size: 1rem;
   }
 
   .profile-pic {
-    width: 110px;
-    margin-bottom: 16px;
+    grid-row: auto;
+  }
+
+  .profile h1 {
+    font-size: clamp(1.4rem, 6.6vw, 2rem);
+  }
+
+  .profile header a {
+    overflow-wrap: anywhere;
+    font-size: 0.9rem;
+  }
+
+  .bio,
+  .contact-list {
+    grid-column: 1 / -1;
   }
 
   .contact-list {
-    display: inline-block;
-    text-align: left;
+    gap: 0.5rem clamp(0.7rem, 3.5vw, 1.5rem);
+    font-size: 0.94rem;
   }
 
-  .main-content {
-    max-width: 100%;
+  body > header h1 {
+    padding: 0;
+    margin-block: 1.5rem;
+    font-size: 1.7rem;
+  }
+
+  .teaching,
+  .talks {
+    margin-block: 1.5rem 3rem;
+    gap: 2rem;
+  }
+
+  .teaching h2,
+  .talk h2 {
+    font-size: 1.125rem;
+    line-height: 1.3;
+    margin-bottom: 0.4rem;
+  }
+
+  .inquiry {
+    grid-template-columns: 32% 1fr;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .inquiry img {
+    grid-row: auto;
+  }
+
+  .course-description {
+    grid-column: 1 / -1;
+  }
+
+  .course-details {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  .course-details span {
+    display: block;
+  }
+
+  .date::before,
+  .course-details span::before {
+    content: none;
+  }
+
+  .poster-gallery {
+    text-wrap: balance;
+    gap: 1.25rem 0.8rem;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  .talk {
+    grid-template-columns: 26% 1fr;
+    gap: 0.875rem;
+    align-items: start;
+  }
+
+  .talk img {
+    margin-top: 0.15rem;
+  }
+
+  .talk li {
+    gap: 0 0.8rem;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
+
+  .venue {
+    flex-basis: 100%;
+  }
+
+  .talk a,
+  .date {
+    line-height: 1.8;
   }
 
   .project-card {
@@ -487,5 +507,37 @@ a:hover {
     width: 100%;
     max-width: 400px;
     margin-inline: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .poster-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .teaching thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .teaching tbody tr {
+    display: grid;
+    gap: 0.15rem;
+    margin-top: 0.9rem;
+  }
+
+  .teaching th:first-child,
+  .teaching td {
+    width: auto;
+    padding: 0;
+    border: 0;
+    font-size: 0.94rem;
+  }
+
+  .teaching td {
+    font-size: 0.875rem;
   }
 }
