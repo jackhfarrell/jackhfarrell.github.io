@@ -173,29 +173,19 @@ a:hover {
   margin-top: 32px;
 }
 
-.project-card,
-.course-card {
+.project-card {
   display: flex;
   align-items: flex-start;
   gap: 24px;
   margin-bottom: 48px;
 }
 
-.project-image,
-.course-image {
-  flex-shrink: 0;
-}
-
 .project-image {
+  flex-shrink: 0;
   width: 300px;
 }
 
-.course-image {
-  width: 220px;
-}
-
-.project-image img,
-.course-image img {
+.project-image img {
   display: block;
   width: 100%;
   border-radius: 5px;
@@ -216,19 +206,13 @@ a:hover {
   margin-inline: auto;
 }
 
-.project-content,
-.course-content {
+.project-content {
   flex: 1;
 }
 
-.project-content h2,
-.course-content h2 {
+.project-content h2 {
   margin-top: 0;
   font-size: 1.5rem;
-}
-
-.course-content h2 {
-  margin-bottom: 4px;
 }
 
 .project-authors {
@@ -237,12 +221,7 @@ a:hover {
   font-size: 0.916667rem;
 }
 
-.course-institution {
-  margin-bottom: -8px;
-}
-
-.project-content p,
-.course-content p {
+.project-content p {
   margin-bottom: 12px;
 }
 
@@ -263,14 +242,112 @@ a:hover {
   color: var(--blue);
 }
 
-.teaching-assistant-section {
-  margin-top: 64px;
+.teaching {
+  display: grid;
+  gap: 3rem;
+  margin-block: 2.5rem 4rem;
+  line-height: 1.5;
 }
 
-.section-divider {
-  margin-block: 0 32px;
-  border: 0;
-  border-top: 1px solid #444;
+.teaching h2 {
+  margin: 0 0 0.6rem;
+  line-height: 1.2;
+}
+
+.teaching p {
+  text-align: left;
+}
+
+.teaching p:last-child {
+  margin-bottom: 0;
+}
+
+.inquiry {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.inquiry img,
+.poster-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.course-details,
+.teaching td {
+  color: #cfcfcf;
+}
+
+.poster-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  text-align: center;
+  list-style: none;
+}
+
+.poster-gallery a {
+  display: block;
+  font-weight: 500;
+}
+
+.poster-gallery img {
+  margin-bottom: 0.55rem;
+}
+
+.teaching table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.teaching th,
+.teaching td {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #444;
+  vertical-align: top;
+}
+
+.teaching th:first-child {
+  width: 62%;
+  padding-right: 1rem;
+}
+
+.teaching tbody th {
+  font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+  .inquiry {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .inquiry img {
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  .poster-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .poster-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .teaching table {
+    font-size: 0.9rem;
+  }
 }
 
 /* Talks */
@@ -401,14 +478,12 @@ a:hover {
     max-width: 100%;
   }
 
-  .project-card,
-  .course-card {
+  .project-card {
     flex-direction: column-reverse;
     gap: 16px;
   }
 
-  .project-image,
-  .course-image {
+  .project-image {
     width: 100%;
     max-width: 400px;
     margin-inline: auto;

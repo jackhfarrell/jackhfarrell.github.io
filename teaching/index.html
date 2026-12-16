@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css?v=20261113-fluid-type">
+    <link rel="stylesheet" href="/styles.css?v=20261215-teaching">
     <script src="https://kit.fontawesome.com/00cc8e5e28.js" crossorigin="anonymous" defer></script>
     <script src="/script.js" defer></script>
 </head>
@@ -32,39 +32,87 @@
     <header>
         <h1>Teaching</h1>
     </header>
-    <main>
-        <section>
-            <h2>Instructor</h2>
-            <hr class="section-divider">
-
-            <div class="course-card">
-                <div class="course-image">
-                    <img src="/teaching/interferometry_project.png" alt="PHYS1400">
-                </div>
-                <div class="course-content">
-                    <h2>PHYS1400: Fundamentals of Scientific Inquiry</h2>
-                    <p class="project-authors course-institution">University of Colorado, Boulder</p>
-                    <p class="project-authors"><em>Instructors:</em> <strong>Jack Farrell</strong>, Maggie Huber</p>
-                    <p>
-                        PHYS1400 is an elective course for freshmen undergraduates aimed at introducing students to skills in scientific inquiry such as programming in Python, typesetting reports in LaTeX, carrying out literature review, and more: skills that are not often explicitly taught in physics courses. In Fall 2025, I co-developed and co-taught this course with Maggie Huber, a fellow graduate student. Throughout the semester, the students completed group projects and delivered poster presentations about their work. Student posters are available on the course page.
-                    </p>
-                    <p><a href="/teaching/phys1400/"><i class="fa-solid fa-folder fa-fw"></i> Course Materials</a></p>
-                </div>
+    <main class="teaching">
+        <section class="inquiry">
+            <img src="/teaching/interferometry_project.png" alt="Students working at an optical table on their interferometry project">
+            <div>
+                <h2>Fundamentals of Scientific Inquiry</h2>
+                <p class="course-details"><a href="/teaching/phys1400/">PHYS 1400</a> · University of Colorado Boulder · Fall&nbsp;2025<br>
+                    <em>Co-developed and taught with Maggie Huber</em></p>
+                <p>When I was an undergraduate, I had to pick up many of the skills I now use every day as a physicist on my own. Maggie and I designed this course so that first-year students could learn to write Python code, read research papers, and typeset their work in LaTeX while pursuing a question that interested them.</p>
+                <p>I want students to develop the confidence to decide what to measure and how to tell whether they can trust a result. For one group, that meant figuring out how to use the interference of light to measure how quickly a soap film thins.</p>
             </div>
         </section>
 
-        <section class="teaching-assistant-section">
-            <h2>Teaching Assistant</h2>
-            <hr class="section-divider">
-            <ul>
-                <li>PHYS 7810: Graduate Special Topics in Physics: Hydrodynamics (Spring 2024), University of Colorado, Boulder</li>
-                <li>PHYS 3090: Introduction to Quantum Computing (Spring 2024), University of Colorado, Boulder</li>
-                <li>PHYS 1110: General Physics I (Fall 2023), University of Colorado, Boulder</li>
-                <li>PHYS 1125: General Physics II for Majors (Spring 2023), University of Colorado, Boulder</li>
-                <li>PHYS 1110: General Physics I (Fall 2022), University of Colorado, Boulder</li>
-                <li>PHYS 1110: General Physics I (Spring 2022), University of Colorado, Boulder</li>
-                <li>PHYS 1110: General Physics I (Fall 2021), University of Colorado, Boulder</li>
+        <section>
+            <h2>Student Projects</h2>
+            <p>Each group worked with a graduate student mentor throughout the semester and presented its findings at our poster fair. Select a project to read the students’ poster (PDF).</p>
+            <ul class="poster-gallery">
+                <li>
+                    <a href="/teaching/projects/optical_tweezers.pdf">
+                        <img src="/teaching/projects/optical_tweezers.webp" width="480" height="288" alt="">
+                        Optical Tweezers
+                    </a>
+                </li>
+                <li>
+                    <a href="/teaching/projects/thin_film_interferometry.pdf">
+                        <img src="/teaching/projects/thin_film_interferometry.webp" width="480" height="288" alt="">
+                        Thin Film Interferometry
+                    </a>
+                </li>
+                <li>
+                    <a href="/teaching/projects/black_hole_mhd.pdf">
+                        <img src="/teaching/projects/black_hole_mhd.webp" width="480" height="288" alt="">
+                        Black Hole Magnetohydrodynamics
+                    </a>
+                </li>
+                <li>
+                    <a href="/teaching/projects/muon_detector.pdf">
+                        <img src="/teaching/projects/muon_detector.webp" width="480" height="288" alt="">
+                        Muon Detector
+                    </a>
+                </li>
+                <li>
+                    <a href="/teaching/projects/ising_model.pdf">
+                        <img src="/teaching/projects/ising_model.webp" width="480" height="288" alt="">
+                        Ising Model
+                    </a>
+                </li>
+                <li>
+                    <a href="/teaching/projects/ion_thrusters.pdf">
+                        <img src="/teaching/projects/ion_thrusters.webp" width="480" height="288" alt="">
+                        Ion Thrusters
+                    </a>
+                </li>
             </ul>
+        </section>
+
+        <section>
+            <h2>Teaching Assistant</h2>
+            <p class="course-details">University of Colorado Boulder</p>
+            <table>
+                <thead>
+                    <tr><th scope="col">Course</th><th scope="col">Semesters</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">PHYS 7810 · Graduate Special Topics in Physics: Hydrodynamics</th>
+                        <td>Spring&nbsp;2024</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">PHYS 3090 · Introduction to Quantum Computing</th>
+                        <td>Spring&nbsp;2024</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">PHYS 1125 · General Physics II for Majors</th>
+                        <td>Spring&nbsp;2023</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">PHYS 1110 · General Physics I</th>
+                        <td>Fall&nbsp;2021, Spring&nbsp;2022, Fall&nbsp;2022, Fall&nbsp;2023</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
     </main>
 </body>
